@@ -57,3 +57,38 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Installing ngrx utilities (dependencies)
+
+ng add @ngrx/store (for store set up)
+ng add @ngrx/effects (for effects set up)
+npm i @ngrx/store-devtools@19 --save (to debug the store within redux dev tools)
+
+## Installing Bootstrap
+
+Step1: npm install bootstrap
+Step2: adding these in angular.json within options.
+node_modules/bootstrap/dist/css/bootstrap.min.css (styles[])
+node_modules/bootstrap/dist/js/bootstrap.min.js (scripts[])
+
+## Running JSON server for mock api
+
+### installing Json server
+
+npm i -g json-server@0
+
+### create a db.json file at root and fill the sample data.
+
+{
+"Users": [{
+"id": 1,
+"name": "Alice",
+"username": "alice123",
+"email": "alice@example.com"
+}]
+}
+
+### run the json server using
+
+    json-server --watch db.json
+# angular-state-ngrx
